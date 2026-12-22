@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T10:48:28.731Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Redstone\"",
+        "target": {
+          "role": "button",
+          "name": "Redstone"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "switch-channels.e2e.ts::switch-channels",
+      "targetId": "web",
+      "instructionDigest": "6a00fe31aaf5de53339547f7137a30a408865c5c050dd1f2e78e6c1e6546a329",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the Redstone channel in the Channels list. The message region now reads \"redstone\" with \"No messages yet\" and the composer is \"Message #redstone\".",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "redstone"
+      },
+      {
+        "text": "No messages yet"
+      },
+      {
+        "text": "Be the first to say hello in #redstone."
+      },
+      {
+        "text": "Message #redstone"
+      },
+      {
+        "role": "textbox",
+        "name": "Message #redstone",
+        "placeholder": "Message #redstone..."
+      },
+      {
+        "role": "region",
+        "name": "Redstone messages"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "general"
+      },
+      {
+        "text": "Steve"
+      },
+      {
+        "text": "@Steve_MC"
+      },
+      {
+        "text": "Hello Overworld"
+      },
+      {
+        "text": "Redstone tips please"
+      },
+      {
+        "text": "Message #general"
+      },
+      {
+        "role": "textbox",
+        "name": "Message #general",
+        "placeholder": "Message #general..."
+      },
+      {
+        "role": "region",
+        "name": "General messages"
+      }
+    ],
+    "endWaitMs": 10715,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

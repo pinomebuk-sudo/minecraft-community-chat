@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T10:47:24.832Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Steve\" into textbox \"Display name\"",
+        "target": {
+          "role": "textbox",
+          "name": "Display name",
+          "placeholder": "e.g. Alex"
+        },
+        "value": "Steve"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Steve_MC\" into textbox \"Minecraft username\"",
+        "target": {
+          "role": "textbox",
+          "name": "Minecraft username",
+          "placeholder": "e.g. alex_builder"
+        },
+        "value": "Steve_MC"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save profile\"",
+        "target": {
+          "role": "button",
+          "name": "Save profile"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "set-name-and-post.e2e.ts::set-name-and-post",
+      "targetId": "web",
+      "instructionDigest": "3fd9cfb44ccad836ac312b3c13d950d376d009b6922c9ca8fa761cde0b727f62",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Set display name to Steve and Minecraft username to Steve_MC, then pressed Save profile. The profile now shows \"Steve\" / \"@Steve_MC\" with \"Saved\", and the anonymous label and name prompt are gone.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Steve"
+      },
+      {
+        "text": "@Steve_MC"
+      },
+      {
+        "role": "textbox",
+        "name": "Message #general",
+        "placeholder": "Message #general..."
+      },
+      {
+        "role": "textbox",
+        "name": "Display name",
+        "placeholder": "e.g. Alex",
+        "value": "Steve"
+      },
+      {
+        "role": "textbox",
+        "name": "Minecraft username",
+        "placeholder": "e.g. alex_builder",
+        "value": "Steve_MC"
+      },
+      {
+        "text": "Saved"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Anonymous"
+      },
+      {
+        "text": "Set your name before posting — pick a display name and Minecraft username."
+      },
+      {
+        "role": "button",
+        "name": "Set your name"
+      },
+      {
+        "role": "textbox",
+        "name": "Message #general",
+        "placeholder": "Set your name to start chatting"
+      },
+      {
+        "text": "Add your display name and Minecraft username to send messages."
+      },
+      {
+        "role": "textbox",
+        "name": "Display name",
+        "placeholder": "e.g. Alex"
+      },
+      {
+        "role": "textbox",
+        "name": "Minecraft username",
+        "placeholder": "e.g. alex_builder"
+      },
+      {
+        "text": "Fill in both fields to save your name."
+      }
+    ],
+    "endWaitMs": 10674,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

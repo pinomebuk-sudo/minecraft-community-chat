@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "flows": {
+    "profile-kept-after-reload": {
+      "flowId": "profile-kept-after-reload",
+      "specDigest": "fd75ccb319f9c88c222e42515054a1557ce25769a75e4b85294b66fd361ed456",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T10:47:52.685Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "a505bc76494417d1b60ca2740d07ab9a11fcfe9c4c63eb221bd11ce29c21b4d8.json",
+        "a21d625c1659c50001c523baea6f011d7f5042b7f764e89c31343fd50d29a545.json"
+      ],
+      "ranAfter": [
+        "set-name-and-post",
+        "switch-channels"
+      ],
+      "ranWith": [
+        "set-name-and-post",
+        "switch-channels"
+      ],
+      "passedTree": "3adab28bbd74b63d9f848178e7b0164f56537f6a",
+      "visitedPaths": [
+        "/"
+      ]
+    },
+    "set-name-and-post": {
+      "flowId": "set-name-and-post",
+      "specDigest": "e189933b77ce14231f7df97a2627c9b720a8233670ed037beec55c109983cc14",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T10:47:52.684Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "f164726a8e626e02d8fcf71d4ff457de2cbf6a42ebf38f82994ebaf9d8aca9f1.json",
+        "4438feb4189cda4b549595af2ce2bc2cdcb950490bf127a16c2c169dee17f86e.json"
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "3adab28bbd74b63d9f848178e7b0164f56537f6a",
+      "visitedPaths": [
+        "/"
+      ]
+    },
+    "switch-channels": {
+      "flowId": "switch-channels",
+      "specDigest": "5c6767904c2cc6ee40c8009775a7ac40c2192854dab2216048e91feac7390008",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T10:48:33.582Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "df380106b3278a8d7eec968ec6e1ffc8aba69115d0fa8e0dbae6c97273b014e0.json",
+        "907776e30ab9f918da0f4d9a55d24cc692119c2425d40334fda0c461a5de86e4.json",
+        "45ebc414fe6e6593d577c96a4aa9f925ec49e1056b1a37bdde7e9680f90da107.json",
+        "b0e5afe3e8315a89bc2ad6bfda473264029d5929b05b3a5a29ef395304905bc7.json"
+      ],
+      "ranAfter": [
+        "set-name-and-post"
+      ],
+      "ranWith": [
+        "set-name-and-post"
+      ]
+    }
+  }
+}

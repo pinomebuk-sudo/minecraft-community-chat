@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "set-name-and-post",
+    "kind": "interactive",
+    "goal": "Set a display name and Minecraft username, then post a message that appears in the channel history",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "steps": [
+      "Open the app",
+      "Set the display name to Steve and the Minecraft username to Steve_MC and press Save",
+      "Post a message saying Hello Overworld"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "General"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Overworld Chat"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Steve"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Steve_MC"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Hello Overworld"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Steve"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Steve_MC"
+      }
+    ]
+  }
+}

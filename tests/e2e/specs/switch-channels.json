@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "switch-channels",
+    "kind": "interactive",
+    "goal": "Switch between fixed public channels and see each channel's own messages",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "steps": [
+      "Open the app",
+      "Set the display name to Alex and the Minecraft username to Alex_MC and press Save",
+      "Post a message saying Redstone tips please",
+      "Open the Redstone channel",
+      "Post a message saying Repeaters need ticks"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Builds"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Alex"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Redstone tips please"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Message #redstone"
+      },
+      {
+        "afterStep": 3,
+        "expectNoText": "Redstone tips please"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Repeaters need ticks"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Alex_MC"
+      }
+    ]
+  }
+}

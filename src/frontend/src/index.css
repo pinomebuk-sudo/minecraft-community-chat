@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/assets/fonts/SpaceGrotesk.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/JetBrainsMono.woff2") format("woff2");
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --font-display: "Space Grotesk", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+    --radius: 0px;
+
+    /* Light mode kept coherent but the app ships dark by default */
+    --background: 0.96 0.008 250;
+    --foreground: 0.2 0.012 250;
+    --card: 0.99 0.004 250;
+    --card-foreground: 0.2 0.012 250;
+    --popover: 0.99 0.004 250;
+    --popover-foreground: 0.2 0.012 250;
+
+    --primary: 0.62 0.17 142;
+    --primary-foreground: 0.16 0.02 142;
+
+    --secondary: 0.9 0.01 250;
+    --secondary-foreground: 0.28 0.012 250;
+    --muted: 0.9 0.01 250;
+    --muted-foreground: 0.5 0.012 250;
+
+    --accent: 0.72 0.12 205;
+    --accent-foreground: 0.16 0.02 205;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --success: 0.6 0.16 145;
+    --success-foreground: 0.16 0.02 145;
+    --warning: 0.78 0.16 75;
+    --warning-foreground: 0.2 0.05 75;
+
+    --border: 0.84 0.012 250;
+    --input: 0.84 0.012 250;
+    --ring: 0.62 0.17 142;
+
+    --chart-1: 0.62 0.17 142;
+    --chart-2: 0.72 0.12 205;
+    --chart-3: 0.7 0.14 70;
+    --chart-4: 0.6 0.15 300;
+    --chart-5: 0.65 0.2 25;
+
+    --sidebar: 0.94 0.008 250;
+    --sidebar-foreground: 0.2 0.012 250;
+    --sidebar-primary: 0.62 0.17 142;
+    --sidebar-primary-foreground: 0.16 0.02 142;
+    --sidebar-accent: 0.88 0.01 250;
+    --sidebar-accent-foreground: 0.28 0.012 250;
+    --sidebar-border: 0.84 0.012 250;
+    --sidebar-ring: 0.62 0.17 142;
+  }
+
+  .dark {
+    /* Deep stone-slate base */
+    --background: 0.16 0.012 250;
+    --foreground: 0.94 0.006 250;
+    --card: 0.205 0.014 250;
+    --card-foreground: 0.94 0.006 250;
+    --popover: 0.23 0.014 250;
+    --popover-foreground: 0.94 0.006 250;
+
+    /* Grass-green primary */
+    --primary: 0.72 0.17 142;
+    --primary-foreground: 0.15 0.02 142;
+
+    --secondary: 0.26 0.014 250;
+    --secondary-foreground: 0.86 0.006 250;
+    --muted: 0.26 0.014 250;
+    --muted-foreground: 0.62 0.01 250;
+
+    /* Diamond-cyan accent */
+    --accent: 0.78 0.11 205;
+    --accent-foreground: 0.16 0.02 205;
+
+    --destructive: 0.62 0.2 25;
+    --destructive-foreground: 0.96 0.006 25;
+
+    --success: 0.72 0.16 145;
+    --success-foreground: 0.15 0.02 145;
+    --warning: 0.8 0.15 75;
+    --warning-foreground: 0.16 0.02 75;
+
+    --border: 0.3 0.014 250;
+    --input: 0.3 0.014 250;
+    --ring: 0.72 0.17 142;
+
+    --chart-1: 0.72 0.17 142;
+    --chart-2: 0.78 0.11 205;
+    --chart-3: 0.8 0.15 75;
+    --chart-4: 0.66 0.16 300;
+    --chart-5: 0.65 0.2 25;
+
+    --sidebar: 0.185 0.014 250;
+    --sidebar-foreground: 0.9 0.006 250;
+    --sidebar-primary: 0.72 0.17 142;
+    --sidebar-primary-foreground: 0.15 0.02 142;
+    --sidebar-accent: 0.26 0.014 250;
+    --sidebar-accent-foreground: 0.9 0.006 250;
+    --sidebar-border: 0.28 0.014 250;
+    --sidebar-ring: 0.72 0.17 142;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke, outline-color, opacity, box-shadow,
+      transform, filter, backdrop-filter;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Pixel-bevelled panel: hard light top/left, dark bottom/right */
+  .pixel-panel {
+    box-shadow: inset 2px 2px 0 0 oklch(0.32 0.014 250), inset -2px -2px 0 0
+      oklch(0.12 0.01 250);
+  }
+
+  .pixel-bevel {
+    box-shadow: inset 2px 2px 0 0 oklch(0.9 0.01 250 / 0.18), inset -2px -2px 0
+      0 oklch(0.1 0.01 250 / 0.55);
+  }
+
+  /* Subtle voxel grid background */
+  .pixel-grid {
+    background-image: linear-gradient(
+        oklch(0.24 0.012 250 / 0.5) 1px,
+        transparent 1px
+      ),
+      linear-gradient(90deg, oklch(0.24 0.012 250 / 0.5) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "flows": {
+    "profile-kept-after-reload": {
+      "plan": [
+        "001497ff122670a4",
+        "187b969d853d6c21",
+        "19b0e73a1a161560",
+        "1c30bc15f49f70b7",
+        "2b49a9841ae041a8",
+        "46f71416e19d1f7d",
+        "76c28d9d1af4ace3",
+        "80415309eb04a87f",
+        "95a493e7a7f582db",
+        "97ea251cf66c62c2",
+        "a8d8b6581995fc6c",
+        "b0c6636e7488e0fd",
+        "cd6096209bd22293",
+        "d451ba12f990b505",
+        "d87755d68d923367"
+      ],
+      "last": "passed"
+    },
+    "set-name-and-post": {
+      "plan": [
+        "001497ff122670a4",
+        "187b969d853d6c21",
+        "19b0e73a1a161560",
+        "1c30bc15f49f70b7",
+        "2b49a9841ae041a8",
+        "46f71416e19d1f7d",
+        "76c28d9d1af4ace3",
+        "80415309eb04a87f",
+        "95a493e7a7f582db",
+        "97ea251cf66c62c2",
+        "a8d8b6581995fc6c",
+        "b0c6636e7488e0fd",
+        "cd6096209bd22293",
+        "d451ba12f990b505",
+        "d87755d68d923367"
+      ],
+      "last": "passed"
+    },
+    "switch-channels": {
+      "plan": [
+        "001497ff122670a4",
+        "187b969d853d6c21",
+        "19b0e73a1a161560",
+        "1c30bc15f49f70b7",
+        "2b49a9841ae041a8",
+        "46f71416e19d1f7d",
+        "76c28d9d1af4ace3",
+        "80415309eb04a87f",
+        "95a493e7a7f582db",
+        "97ea251cf66c62c2",
+        "a8d8b6581995fc6c",
+        "b0c6636e7488e0fd",
+        "cd6096209bd22293",
+        "d451ba12f990b505",
+        "d87755d68d923367"
+      ],
+      "last": "passed"
+    }
+  },
+  "order": [
+    "set-name-and-post",
+    "switch-channels",
+    "profile-kept-after-reload"
+  ]
+}

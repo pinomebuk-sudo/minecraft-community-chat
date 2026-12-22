@@ -1,0 +1,74 @@
+// Version: 4.0.0
+type AccessControlState__204832294 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__256279894>
+  };
+type ChannelId__1046335106 = ChannelId__821026820;
+type ChannelId__278353126 = Text;
+type ChannelId__821026820 = Text;
+type ChatState__64971938 =
+  {
+    messages : Map__708614415<MessageId__345815942, Message__702227878>;
+    var nextMessageId : Nat
+  };
+type Data__788600287<K, V> =
+  {var count : Nat__402453670; kvs : [var ?(K, V)]};
+type Internal__490304972<K, V> =
+  {children : [var ?Node__431649168<K, V>]; data : Data__788600287<K, V>};
+type Leaf__980843946<K, V> = {data : Data__788600287<K, V>};
+type Map__708614415<K, V> = Map__971250969<K, V>;
+type Map__89396485<K, V> =
+  {var root : Node__431649168<K, V>; var size : Nat__402453670};
+type Map__971250969<K, V> = Map__89396485<K, V>;
+type MessageId__291319400 = Nat;
+type MessageId__345815942 = Nat;
+type MessageId__810287564 = MessageId__291319400;
+type Message__242275943 = Message__454780518;
+type Message__454780518 =
+  {
+    authorDisplayName : Text;
+    authorMinecraftUsername : Text;
+    channel : ChannelId__1046335106;
+    createdAt : Timestamp__753029554;
+    id : MessageId__810287564;
+    text : Text
+  };
+type Message__702227878 =
+  {
+    authorDisplayName : Text;
+    authorMinecraftUsername : Text;
+    channel : ChannelId__278353126;
+    createdAt : Timestamp__771871407;
+    id : MessageId__345815942;
+    text : Text
+  };
+type Nat__402453670 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewActor__769816496 =
+  {
+    accessControlState : AccessControlState__204832294;
+    chatState : ChatState__64971938
+  };
+type Node__431649168<K, V> =
+  {#internal : Internal__490304972<K, V>; #leaf : Leaf__980843946<K, V>};
+type OldActor__512397517 = {};
+type Timestamp__301639476 = Int;
+type Timestamp__753029554 = Timestamp__301639476;
+type Timestamp__771871407 = Int;
+type UserRole__256279894 = {#admin; #guest; #user};
+{
+  "00000000_000000" : OldActor__512397517 -> NewActor__769816496
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__708614415<Principal, UserRole__256279894>
+    };
+  stable chatState :
+    {
+      messages : Map__708614415<MessageId__810287564, Message__242275943>;
+      var nextMessageId : Nat
+    }
+};

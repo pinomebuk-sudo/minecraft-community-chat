@@ -1,0 +1,108 @@
+type Value = 
+ variant {
+   "bool": bool;
+   float: float64;
+   "int": int;
+   "nat": nat;
+   "null";
+   "text": text;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type Timestamp = int;
+type Result__1 = 
+ record {
+   hasMore: bool;
+   rows: vec vec Cell;
+ };
+type Result_2 = 
+ variant {
+   err: Error;
+   ok;
+ };
+type Result_1 = 
+ variant {
+   err: ChatError;
+   ok: vec Message;
+ };
+type Result = 
+ variant {
+   err: ChatError;
+   ok: Message;
+ };
+type MessageId = nat;
+type Message = 
+ record {
+   authorDisplayName: text;
+   authorMinecraftUsername: text;
+   channel: ChannelId;
+   createdAt: Timestamp;
+   id: MessageId;
+   "text": text;
+ };
+type Error = 
+ variant {
+   AmbiguousAttribute: record {
+                         field: text;
+                         sources: vec text;
+                       };
+   FrontendOriginMismatch: record {
+                             expected: vec text;
+                             got: text;
+                           };
+   FrontendOriginsNotConfigured;
+   MalformedCandid;
+   MissingField: text;
+   MixedSsoSources: record {
+                      otherKeys: vec text;
+                      ssoKeys: vec text;
+                    };
+   NoAttributes;
+   Stale: record {ageNs: nat;};
+   UnknownNonce;
+   UntrustedSsoSource: record {domain: text;};
+ };
+type ChatError = 
+ variant {
+   displayNameTooLong: record {max: nat;};
+   emptyDisplayName;
+   emptyMessage;
+   emptyMinecraftUsername;
+   messageTooLong: record {max: nat;};
+   minecraftUsernameTooLong: record {max: nat;};
+   unknownChannel: ChannelId;
+ };
+type ChannelId = text;
+type Channel = 
+ record {
+   id: ChannelId;
+   name: text;
+ };
+type Cell = 
+ record {
+   name: text;
+   value: Value;
+ };
+service : {
+  _initialize_access_control: () -> ();
+  _internet_identity_sign_in_finish: () -> (Result_2);
+  _internet_identity_sign_in_start: () -> (blob);
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  execute: (qJson: text) -> (Result__1) query;
+  getApiDoc: () -> (text) query;
+  getCallerUserRole: () -> (UserRole) query;
+  /// Public: read a channel's message history, oldest first. Anonymous callers allowed.
+  getMessages: (channel: ChannelId, offset: nat, limit: nat) ->
+   (Result_1) query;
+  isCallerAdmin: () -> (bool) query;
+  /// Public: list the fixed public channels. Anonymous callers allowed.
+  listChannels: () -> (vec Channel) query;
+  /// Public: post a message to a channel. Any caller, including anonymous, may post.
+  postMessage: (channel: ChannelId, displayName: text, minecraftUsername:
+   text, "text": text) -> (Result);
+  schema: () -> (text) query;
+}

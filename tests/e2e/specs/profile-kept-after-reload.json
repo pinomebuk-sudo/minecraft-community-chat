@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "profile-kept-after-reload",
+    "kind": "interactive",
+    "goal": "The chosen display name and Minecraft username are kept and shown beside messages after a reload",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "steps": [
+      "Open the app",
+      "Set the display name to Herobrine and the Minecraft username to Hero_Brine and press Save",
+      "Post a message saying Anyone there",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Help"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Herobrine"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Anyone there"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Overworld Chat"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Herobrine"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Anyone there"
+      }
+    ]
+  }
+}
